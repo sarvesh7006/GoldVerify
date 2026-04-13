@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>GoldChain Verification</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>🔗 GoldChain Verification</h1>
+
+    <div id="status" class="status loading">
+      Verifying gold authenticity...
+    </div>
+
+    <div id="details" class="card hidden">
+      <h2>Gold Details</h2>
+      <p><strong>HUID:</strong> <span id="huid"></span></p>
+      <p><strong>Purity:</strong> <span id="purity"></span></p>
+      <p><strong>Weight:</strong> <span id="weight"></span></p>
+
+      <h2>Jeweller</h2>
+      <p><strong>Shop:</strong> <span id="shop"></span></p>
+      <p><strong>Trust XP:</strong> ⭐ <span id="trust"></span></p>
+
+      <h2>Buyback</h2>
+      <p id="buyback"></p>
+    </div>
+  </div>
+
+  <script src="verify.js"></script>
+</body>
+</html>

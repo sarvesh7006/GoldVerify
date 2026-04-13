@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.status {
+  padding: 15px;
+  text-align: center;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.loading {
+  background: #fff3cd;
+}
+
+.verified {
+  background: #d4edda;
+  color: #155724;
+}
+
+.failed {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.card.hidden {
+  display: none;
+}
+
+.card h2 {
+  margin-top: 20px;
+}
